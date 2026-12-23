@@ -106,12 +106,13 @@ p { margin: 0 0 1em; }
 .page-head h1 { font-size: clamp(1.9rem, 2.4vw + 1rem, 2.7rem); margin: 0; }
 .page-head .app { display: flex; gap: 16px; align-items: center; margin-bottom: 16px; }
 .page-head .app img { width: 64px; height: 64px; border-radius: 23%; }
-.jump { display: flex; gap: 16px; font-weight: 700; }
+.jump { display: flex; flex-wrap: wrap; gap: 6px 16px; font-weight: 700; }
 .prose { max-width: 780px; }
 .policy-lang { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px clamp(18px, 3vw, 28px) 20px; margin: 20px 0; }
 .policy-lang h2 { font-size: 1.25rem; margin: 1.6em 0 .5em; }
 .policy-lang .muted, .muted { color: var(--muted); }
-.policy-lang ul { padding-left: 1.3em; }
+.policy-lang h3 { font-size: 1.08rem; margin: 1.4em 0 .4em; }
+.policy-lang ul, .policy-lang ol { padding-left: 1.3em; }
 .notice { max-width: 680px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 28px; margin: 40px 0; }
 
 /* Footer */
